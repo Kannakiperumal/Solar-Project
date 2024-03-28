@@ -1,0 +1,10 @@
+api_url : http://localhost:8000/api
+
+clientId : 7195399531-q3mg5m2c3prgin6hp3pljf8u7h2hi449.apps.googleusercontent.com
+
+REACT_APP_BASE_URL='http://localhost:8000'
+
+api_url : http://localhost:8000/api
+
+clientId : 7195399531-q3mg5m2c3prgin6hp3pljf8u7h2hi449.apps.googleusercontent.com
+REACT_APP_GOOGLE_MAPS_API_KEY: AIzaSyAaMrr4CWAE1OWuHixn5K-WAINrrQPKITo

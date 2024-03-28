@@ -1,0 +1,5 @@
+Plant configuration details
+
+user login details?
+
+clientadmin has access to all sites or are they going to be assigned the sites?

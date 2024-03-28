@@ -1,0 +1,30 @@
+query to delete all records except 0, 15, 30, and 45 minute records
+
+db.getCollection("MqttData").aggregate([
+    {
+        $project: {
+            _id: 1,
+            Time: 1,
+            topic: 1,
+            minute: { $minute: {"$dateFromString": {"dateString": "$Time"}} }
+        }
+    },
+    {
+        $match: {
+            $or: [
+                { minute: 0 },
+                { minute: 15 },
+                { minute: 30 },
+                { minute: 45 }
+            ]
+        }
+    },
+    {
+        $out: "MqttData_temp"
+    }
+])
+
+
+db.MqttData.drop()
+
+db.MqttData_temp.renameCollection("MqttData")

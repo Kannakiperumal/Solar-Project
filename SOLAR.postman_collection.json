@@ -1,0 +1,644 @@
+{
+	"info": {
+		"_postman_id": "3347e87e-142f-42d6-b33a-d7875f139a10",
+		"name": "SOLAR",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "upload plant data",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/home/m2data/Documents/PROJECT/solar/assets/csvworkout/check/plant.csv"
+						}
+					],
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/uploadPlantData",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"uploadPlantData"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "upload device details",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/home/m2data/Documents/PROJECT/solar/assets/csvworkout/check/mqttconfig.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/uploadPlantDeviceData",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"uploadPlantDeviceData"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get plant mqtt record",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"topic\" : \"cviot-2dea-9e65-f908-db93/Registers\",\n    \"plantID\" : \"202212001_COP\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/getPlantMqtt",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"getPlantMqtt"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get intermediate mqtt plant merge data",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"plantID\" : \"202212001_COP\",\n    \"topic\" : \"cviot-2dea-9e65-f908-db93/Registers\"\n\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/mergeMqttWithPlant",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"mergeMqttWithPlant"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add user data",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/home/m2data/Documents/PROJECT/solar/assets/csvworkout/usercreation.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/saveOrDeleteUser",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"saveOrDeleteUser"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update user data",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\" : \"aadhav_sias@gmail.com\",\n    \"password\" : \"admin@123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://15.207.48.244:8000/api/updateUserData",
+					"protocol": "http",
+					"host": [
+						"15",
+						"207",
+						"48",
+						"244"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"updateUserData"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "excelToJson",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjp7Il9pZCI6IjYzZTYzODczMzRjZjdiNGQxNTJiZjQ4NyIsInVzZXJJZCI6ImNkMTM5Y2Q4LWM4MzEtNDdkZi05MjhmLTQxZjg0YjdmNmE0YiIsInVzZXJOYW1lIjoiSi4gU2h5YW0gUHJha2FzaCIsImVtYWlsIjoianNoeWFtcHJha2FzaEBnbWFpbC5jb20iLCJtb2JpbGUiOiI5ODQwMzk4NTQxIiwicGFzc3dvcmQiOiIkMmIkMTAkMXpZdWhOZWhDWGNOZDNVLzgyVTNnZTNCTVNLdE00ZVM2aExMbGNLNldkZVQyNG85cDI3MGUiLCJpc0FjdGl2ZSI6ZmFsc2UsInJvbGUiOiJzdXBlckFkbWluIiwiYXNzb2NpYXRlZFBsYW50cyI6WyIiXSwiY3JlYXRlZERhdGUiOiIyMDIzLTAyLTEwIDEyOjI4OjM1In0sImxvZ2luVGltZSI6IjIvMTMvMjAyMywgNDowNToyMCBQTSIsImlhdCI6MTY3NjI4NDUyMCwiZXhwIjoxNjc2Mjg4MTIwfQ.SrOGnvKvDyXsU0fnZ6b9toi8ASfGVuZX5BDdY64Ejho\"",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/home/m2data/Downloads/Web Scada Config File_NISO_3mw.xlsx"
+						},
+						{
+							"key": "file",
+							"value": "\"202207_COP\"",
+							"type": "text",
+							"disabled": true
+						}
+					],
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/excelToJson",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"excelToJson"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\" : \"nisowindenergy1mw@gmail.com\",\n    \"password\" : \"admin@123\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/uploadPlantDeviceData",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"uploadPlantDeviceData"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "check route",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"check\": \"checking route\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://15.207.48.244:8000/api/check",
+					"protocol": "http",
+					"host": [
+						"15",
+						"207",
+						"48",
+						"244"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"check"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Plants",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjp7Il9pZCI6IjYzYzhlN2JiNjczMTFiNTI3MGI1OTU1NyIsInVzZXJJZCI6IjlmMWE3YWEzLTBlZTctNGZkMy1hN2I2LTQ3Yzg2YjIyZDZhNSIsInVzZXJOYW1lIjoiSi4gU2h5YW0gUHJha2FzaCIsImVtYWlsIjoianNoeWFtcHJha2FzaEBnbWFpbC5jb20iLCJtb2JpbGUiOiI5ODQwMzk4NTQxIiwicGFzc3dvcmQiOiIkMmIkMTAkSzBJWEliTVpVNDNTZVNlRi9rU2FvT2Vick5aVjZQdjYwcXU4LlZtV01kVHVhVm5DSzBRVUMiLCJpc0FjdGl2ZSI6ZmFsc2UsInJvbGUiOiJzdXBlckFkbWluIiwiYXNzb2NpYXRlZFBsYW50cyI6WyIiXSwiY3JlYXRlZERhdGUiOiIyMDIzLTAxLTE5IDA2OjQ4OjI3In0sImxvZ2luVGltZSI6IjEvMjcvMjAyMywgMzo1MjoxNCBQTSIsImlhdCI6MTY3NDgxNDkzNCwiZXhwIjoxNjc0ODE4NTM0fQ.wLfF4AXtDYmP5UVQQeTVIcNdQdbkz1edko31dZx8m7A",
+						"type": "default"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/getallplants",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"getallplants"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "mqtt Records with Date Range",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"plantID\" : \"202212001_COP\",\n    \"email\": \"jshyamprakash@gmail.com\",\n    \"startDate\": \"2023-02-01T10:05:57.000Z\"\n    \n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/mergeMqttWithPlantWithRange",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"mergeMqttWithPlantWithRange"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Forgot password",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\" : \"jshyamprakash@gmail.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/forgotpassword",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"forgotpassword"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Reset Password",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"password\" : \"temp123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/resetpassword/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjp7Il9pZCI6IjYzZDM5NzY0MmRkYjkxZmM5OTc5Yzk4YiIsInVzZXJJZCI6ImQzNGViMjAyLWYzNmUtNGI2MS1hZjIwLTM3YWNiM2E1YzgyNSIsInVzZXJOYW1lIjoiSi4gU2h5YW0gUHJha2FzaCIsImVtYWlsIjoianNoeWFtcHJha2FzaEBnbWFpbC5jb20iLCJtb2JpbGUiOiI5ODQwMzk4NTQxIiwicGFzc3dvcmQiOiIkMmIkMTAkUmk4SHJzNlNJOGlwcENLenVabC8xT3FzVWQ1UVdiRVptSkxNbjFmNzNWaXVBaktDazlXckciLCJpc0FjdGl2ZSI6dHJ1ZSwicm9sZSI6InN1cGVyQWRtaW4iLCJhc3NvY2lhdGVkUGxhbnRzIjpbXSwiY3JlYXRlZERhdGUiOiIyMDIzLTAxLTI3IDA5OjIwOjM2In0sImlhdCI6MTY3NTc1MDY5MSwiZXhwIjoxNjc1NzUwOTkxfQ.A2j4ICLn7cZlfufk3AFW3dzNi4I1O4tvNKr4zYBFF-0",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"resetpassword",
+						"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjp7Il9pZCI6IjYzZDM5NzY0MmRkYjkxZmM5OTc5Yzk4YiIsInVzZXJJZCI6ImQzNGViMjAyLWYzNmUtNGI2MS1hZjIwLTM3YWNiM2E1YzgyNSIsInVzZXJOYW1lIjoiSi4gU2h5YW0gUHJha2FzaCIsImVtYWlsIjoianNoeWFtcHJha2FzaEBnbWFpbC5jb20iLCJtb2JpbGUiOiI5ODQwMzk4NTQxIiwicGFzc3dvcmQiOiIkMmIkMTAkUmk4SHJzNlNJOGlwcENLenVabC8xT3FzVWQ1UVdiRVptSkxNbjFmNzNWaXVBaktDazlXckciLCJpc0FjdGl2ZSI6dHJ1ZSwicm9sZSI6InN1cGVyQWRtaW4iLCJhc3NvY2lhdGVkUGxhbnRzIjpbXSwiY3JlYXRlZERhdGUiOiIyMDIzLTAxLTI3IDA5OjIwOjM2In0sImlhdCI6MTY3NTc1MDY5MSwiZXhwIjoxNjc1NzUwOTkxfQ.A2j4ICLn7cZlfufk3AFW3dzNi4I1O4tvNKr4zYBFF-0"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Pdf test",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"plantID\" : \"202212002_INF\",\n    \"email\" : \"jshyamprakash@gmail.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/dailyReportGenerate",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"dailyReportGenerate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "cron test",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://15.207.48.244:8000/api/cronTest",
+					"protocol": "http",
+					"host": [
+						"15",
+						"207",
+						"48",
+						"244"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"cronTest"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Alarms",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/getAllAlarms",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"getAllAlarms"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Users",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/getUsers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"getUsers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Monthly Report",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"plantID\" : \"202212003_SSM\",\n    \"email\": \"jshyamprakash@gmail.com\",\n    \"startDate\": \"2023-06-01T10:05:57.000Z\"\n    \n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://15.207.48.244:8000/api/monthlyReportGenerate",
+					"protocol": "http",
+					"host": [
+						"15",
+						"207",
+						"48",
+						"244"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"monthlyReportGenerate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get monthly report",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"plantID\": \"202212001_COP\",\n    \"year\": \"2023\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/getMonthlyReport",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"getMonthlyReport"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "saveIconImage",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/home/m2data/Documents/PROJECT/solar/frontend/src/assets/images/adhve_logo.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/saveImage",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"saveImage"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5500/api/xlupload",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "xlxs",
+							"type": "file",
+							"src": "/home/m2data/Documents/TRAINING/payslip/server/files/Employeedetails.xlsx"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:5500/api/xlupload",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5500",
+					"path": [
+						"api",
+						"xlupload"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/check",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"check"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

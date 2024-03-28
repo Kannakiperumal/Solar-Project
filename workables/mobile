@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net" modified="2023-09-22T08:24:20.438Z" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36" etag="d8oXOXM_oIXxgkXC-W-X" version="21.7.4" type="device">
+  <diagram name="Page-1" id="f1b7ffb7-ca1e-a977-7cf5-a751b3c06c05">
+    <mxGraphModel dx="1406" dy="1940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="826" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-61" value="" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.smartphone;" vertex="1" parent="1">
+          <mxGeometry x="150" width="490" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-62" value="" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;strokeWidth=1;shape=mxgraph.mockup.graphics.gauge;fillColor=#ffffff;strokeColor=#999999;gaugePos=25;scaleColors=#bbddff,#ddeeff,#99ccff;gaugeLabels=,,;needleColor=#008cff;" vertex="1" parent="1">
+          <mxGeometry x="340" y="100" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-63" value="CPU[%]" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.graphics.anchor;fontColor=#666666;" vertex="1" parent="vyjFT2JUXvC7xy9JSwMA-62">
+          <mxGeometry x="25" y="20" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-64" value="0" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.graphics.anchor;align=left;fontColor=#666666;" vertex="1" parent="vyjFT2JUXvC7xy9JSwMA-62">
+          <mxGeometry x="20" y="75" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-65" value="100" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.graphics.anchor;align=right;fontColor=#666666;" vertex="1" parent="vyjFT2JUXvC7xy9JSwMA-62">
+          <mxGeometry x="30" y="75" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-66" value="" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.lightbulb;" vertex="1" parent="1">
+          <mxGeometry x="590" y="15" width="22.8" height="29.7" as="geometry" />
+        </mxCell>
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-70" value="Weather&#xa;" style="strokeColor=#dddddd;shadow=1;strokeWidth=1;rounded=1;absoluteArcSize=1;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="170" y="240" width="440" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vyjFT2JUXvC7xy9JSwMA-72" value="Weather&#xa;" style="strokeColor=#dddddd;shadow=1;strokeWidth=1;rounded=1;absoluteArcSize=1;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="175" y="310" width="440" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

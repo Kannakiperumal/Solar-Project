@@ -1,0 +1,14 @@
+console.developers.google.com
+
+create new project
+
+
+after creating, select credentials -> configure consent screen
+
+
+create credentials
+
+Authorized javascript origin -> http://localhost:3000
+
+
+client id:  7195399531-q3mg5m2c3prgin6hp3pljf8u7h2hi449.apps.googleusercontent.com

@@ -1,0 +1,15 @@
+inverter 4 digits
+
+
+DC should be todays cumulative value instead of instantaneous
+
+Inverter - INV
+
+cur - today
+
+weather data: 31.6 celcius ambient temperature
+
+VC should be VCB
+
+
+DC TKWH AND CKWH are 10^-41.  How to calculate.

@@ -1,0 +1,42 @@
+db.getCollection("MqttData").aggregate([
+  {
+    $group:
+      /**
+       * _id: The id of the group.
+       * fieldN: The first field name.
+       */
+      {
+        _id: {
+          topic: "$topic",
+          Time: "$Time",
+        },
+        "dups" : {"$addToSet" : "$_id"},
+        count: {
+          $sum: 1,
+        },
+      },
+  },
+  {
+    $match:
+      /**
+       * query: The query in MQL.
+       */
+      {
+        count: {
+          $gt: 1,
+        },
+      },
+  },
+  {
+    $count:
+      /**
+       * Provide the field name for the count.
+       */
+      "string",
+  },
+
+], {allowDiskUse: true})
+//.forEach(function(doc) {
+//    doc.dups.shift();      // First element skipped for deleting
+//    db.MqttData.remove({_id : {$in: doc.dups }});  // Delete remaining duplicates
+//})

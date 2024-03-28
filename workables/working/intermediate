@@ -1,0 +1,2085 @@
+/* 1 */
+{
+    "_id" : ObjectId("639a18e3b16f49cd1f6a0c89"),
+    "plantID" : "202212001_COP",
+    "DCMW" : "2 MW",
+    "ACMW" : "1.6 MW",
+    "lat" : "8.4724917",
+    "address" : {
+        "addr1" : "S.no 493/1,",
+        "addr2" : "nedunkulam village,",
+        "addr3" : "sattankulam taluk",
+        "addr4" : "tuticorin district, pincode:628704"
+    },
+    "wms" : [ 
+        {
+            "wmsID" : "1",
+            "type" : "IRRADIATION 1",
+            "name" : "TRINITY",
+            "model" : "ADS100",
+            "warrantyEndDate" : ""
+        }, 
+        {
+            "wmsID" : "2",
+            "type" : "IRRADIATION 2",
+            "name" : "TRINITY",
+            "model" : "ADS100",
+            "warrantyEndDate" : "",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_WMS1",
+                    "position" : "3",
+                    "tagID" : "IRRADIANCE",
+                    "desc" : "IRRADIANCE MEASURED BY PYRANOMETER IN W/M^2",
+                    "tagValue" : "0"
+                }
+            ]
+        }, 
+        {
+            "wmsID" : "3",
+            "type" : "AMBIENT TEMP",
+            "name" : "MEANWELL",
+            "model" : "ADS100",
+            "warrantyEndDate" : "",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_WMS1",
+                    "position" : "2",
+                    "tagID" : "AMB_TEMPERATURE",
+                    "desc" : "AMBIENT TEMPERATURE IN CELSIUS",
+                    "tagValue" : "256"
+                }
+            ]
+        }, 
+        {
+            "wmsID" : "4",
+            "type" : "WIND SPEED",
+            "name" : "SPEEDER",
+            "model" : "WS102",
+            "warrantyEndDate" : "",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_WMS1",
+                    "position" : "1",
+                    "tagID" : "WIND_SPEED",
+                    "desc" : "WIND SPEED MEASURED BY ANEMOMETER IN KM/HR",
+                    "tagValue" : "8"
+                }
+            ]
+        }, 
+        {
+            "wmsID" : "5",
+            "type" : "RAIN SENSOR",
+            "name" : "",
+            "model" : "",
+            "warrantyEndDate" : ""
+        }, 
+        {
+            "wmsID" : "6",
+            "type" : "HUMIDITY",
+            "name" : "",
+            "model" : "",
+            "warrantyEndDate" : ""
+        }
+    ],
+    "vcb" : [ 
+        {
+            "trfID" : "1",
+            "vcbID" : "1",
+            "kvRating" : "33KV",
+            "name" : "TRIVECTOR SECURE METER",
+            "wEndDate" : "",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "1",
+                    "tagID" : "VOLT_RY",
+                    "desc" : "VOLTAGE MEASURED IN VOLTS",
+                    "tagValue" : "18277.88671875"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "2",
+                    "tagID" : "VOLT_YB",
+                    "desc" : "VOLTAGE MEASURED IN VOLTS",
+                    "tagValue" : "18245.115234375"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "3",
+                    "tagID" : "VOLT_BR",
+                    "desc" : "VOLTAGE MEASURED IN VOLTS",
+                    "tagValue" : "18010.97265625"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "4",
+                    "tagID" : "CUR_R",
+                    "desc" : "LINE CURRENT READ IN AMPS",
+                    "tagValue" : "0.1326240599155426"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "5",
+                    "tagID" : "CUR_Y",
+                    "desc" : "LINE CURRENT READ IN AMPS",
+                    "tagValue" : "0.13962000608444214"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "6",
+                    "tagID" : "CUR_B",
+                    "desc" : "LINE CURRENT READ IN AMPS",
+                    "tagValue" : "0.10099609196186066"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "7",
+                    "tagID" : "ACT_PWR_EXPORT",
+                    "desc" : "THREE PHASE RESISTIVE POWER MEASUED IN KW",
+                    "tagValue" : "3.303874969482422"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "8",
+                    "tagID" : "FREQ",
+                    "desc" : "FREQUENCY READ IN HZ",
+                    "tagValue" : "0.45481249690055847"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "9",
+                    "tagID" : "PF",
+                    "desc" : "AVERAGE 3 PHASE POWER FACTOR",
+                    "tagValue" : "49.913909912109375"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "10",
+                    "tagID" : "PWR_EXPORT",
+                    "desc" : "AMOUNT OF UNITS EXPORTED IN A DAY IN KWH",
+                    "tagValue" : "11125.107421875"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "11",
+                    "tagID" : "EXPORT_KWH",
+                    "desc" : "AMOUNT UNITS EXPORTED TILL TODAY IN KWH",
+                    "tagValue" : "31616"
+                }, 
+                {
+                    "topic" : "202212001_COP_VCB1",
+                    "position" : "12",
+                    "tagID" : "STATUS",
+                    "desc" : "VCB ON OFF STATUS",
+                    "tagValue" : "0"
+                }
+            ]
+        }, 
+        {
+            "trfID" : "2",
+            "vcbID" : "2",
+            "kvRating" : "33KV",
+            "name" : "TRIVECTOR SECURE METER",
+            "wEndDate" : ""
+        }
+    ],
+    "transformer" : [ 
+        {
+            "trfID" : "1",
+            "MVA" : "1.75 MVA",
+            "name" : "PADMAVAHINI TRANSFORMERS PRIVATE LIMITED (TEMP CONTROLLER ) PMC 2249A",
+            "wEndDate" : "",
+            "acdb" : [ 
+                {
+                    "trfID" : "1",
+                    "acdbID" : "1",
+                    "ampsRating" : "2000 A",
+                    "name" : "ELECTROVAST",
+                    "wEndDate" : "",
+                    "inverter" : [ 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "1",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "56",
+                            "moduleType" : "540",
+                            "scb" : [ 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "1",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "56",
+                                    "moduleType" : "540"
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "2",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "3",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "4",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "5",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "6",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "7",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "8",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "9",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "10",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "11",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }, 
+                                {
+                                    "trfID" : "1",
+                                    "acdbID" : "1",
+                                    "invID" : "1",
+                                    "scbID" : "12",
+                                    "kwRating" : "",
+                                    "type_s_c" : "",
+                                    "model" : "",
+                                    "manufacturer" : "",
+                                    "wEndDate" : "",
+                                    "moduleNumbers" : "",
+                                    "moduleType" : ""
+                                }
+                            ],
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "10",
+                                    "tagID" : "TEMP_INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "3.156845180430948e-41"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "5205.5"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "30080"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV1",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "2",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "10",
+                                    "tagID" : "TEMP_INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "6.026704435368173e-41"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "15241"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "30976"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV2",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "3",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "10",
+                                    "tagID" : "TEMP INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "3.730817031418393e-41"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "15447.5"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "30976"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV3",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "4",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "10",
+                                    "tagID" : "TEMP INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "7.89211295107737e-41"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "15364"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "-25344"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV4",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "5",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "10",
+                                    "tagID" : "TEMP INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "7.174648137343063e-42"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "15405"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "31360"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV5",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "6",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "10",
+                                    "tagID" : "TEMP_INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "2.582873329443503e-41"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "15199"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "31744"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV6",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "7",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "10",
+                                    "tagID" : "TEMP_INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "9.04005665305226e-41"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "15463.5"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "32512"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV7",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "8",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "10",
+                                    "tagID" : "TEMP_INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : "1.7219155529623352e-41"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : "15356"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : "25984"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV8",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : "0"
+                                }
+                            ]
+                        }, 
+                        {
+                            "trfID" : "1",
+                            "acdbID" : "1",
+                            "invID" : "9",
+                            "kwRating" : "200 KW",
+                            "type_s_c" : "C",
+                            "model" : "",
+                            "manufacturer" : "",
+                            "wEndDate" : "",
+                            "moduleNumbers" : "",
+                            "moduleType" : "",
+                            "tags" : [ 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "1",
+                                    "tagID" : "DC_PWR",
+                                    "desc" : "DC POWER OF THE INVERTER IN KW",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "2",
+                                    "tagID" : "V1",
+                                    "desc" : "A-B LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "3",
+                                    "tagID" : "V2",
+                                    "desc" : "B-C LINE VOLTGAE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "4",
+                                    "tagID" : "V3",
+                                    "desc" : "C-A LINE VOLTAGE OF INVERTER IS READ IN VOLTS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "5",
+                                    "tagID" : "C1",
+                                    "desc" : "PHASE A CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "6",
+                                    "tagID" : "C2",
+                                    "desc" : "PHASE B CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "7",
+                                    "tagID" : "C3",
+                                    "desc" : "PHASE C CURRENT OF INVERTER IS READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "8",
+                                    "tagID" : "ACT_PWR",
+                                    "desc" : "ACTIVE POWER OF INVERTER READ IN KW",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "9",
+                                    "tagID" : "FRQ",
+                                    "desc" : "FREQUENCY IN HERTZ",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "10",
+                                    "tagID" : "TEMP_INV",
+                                    "desc" : "INTERNAL CABINET TEMPERATURE OF THE INVERTER IN CELSIUS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "11",
+                                    "tagID" : "DLY_PWR",
+                                    "desc" : "AMOUNT OF UNIT GENERATED IN A DAY IN KWH",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "12",
+                                    "tagID" : "TTL_PWR",
+                                    "desc" : "TOTAL AMOUNT OF UNITS GENERATED BY A INVERTER IN KWH",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "13",
+                                    "tagID" : "APP_PWR",
+                                    "desc" : "TOTAL APPARENT POWER READ IN KVA",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "14",
+                                    "tagID" : "ST1",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "15",
+                                    "tagID" : "ST2",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "16",
+                                    "tagID" : "ST3",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "17",
+                                    "tagID" : "ST4",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "18",
+                                    "tagID" : "ST5",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "19",
+                                    "tagID" : "ST6",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "20",
+                                    "tagID" : "ST7",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "21",
+                                    "tagID" : "ST8",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }, 
+                                {
+                                    "topic" : "202212001_COP_INV9",
+                                    "position" : "22",
+                                    "tagID" : "ST9",
+                                    "desc" : "STRING CURRENT  READ IN AMPS",
+                                    "tagValue" : null
+                                }
+                            ]
+                        }
+                    ],
+                    "tags" : [ 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "1",
+                            "tagID" : "ACT_PWR_EXPORT",
+                            "desc" : "ACTIVE POWER EXPORT",
+                            "tagValue" : "700416"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "2",
+                            "tagID" : "CUR_R",
+                            "desc" : "CURRENT A",
+                            "tagValue" : "0"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "3",
+                            "tagID" : "CUR_Y",
+                            "desc" : "CURRENT B",
+                            "tagValue" : "0"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "4",
+                            "tagID" : "CUR_B",
+                            "desc" : "CURRENT C",
+                            "tagValue" : "0"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "5",
+                            "tagID" : "VOLT_AB",
+                            "desc" : "VOLTAGE A-B",
+                            "tagValue" : "753.5298461914062"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "6",
+                            "tagID" : "VOLT_BC",
+                            "desc" : "VOLTAGE B-C",
+                            "tagValue" : "765.6944580078125"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "7",
+                            "tagID" : "VOLT_CA",
+                            "desc" : "VOLTAGE C-A",
+                            "tagValue" : "764"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "8",
+                            "tagID" : "ACT_PWR",
+                            "desc" : "ACTIVE POWER TOTAL",
+                            "tagValue" : "0"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "9",
+                            "tagID" : "AVG_PF",
+                            "desc" : "POWER FACTOR",
+                            "tagValue" : "null"
+                        }, 
+                        {
+                            "topic" : "202212001_COP_ACDB1",
+                            "position" : "10",
+                            "tagID" : "FREQ",
+                            "desc" : "FREQUENCY",
+                            "tagValue" : "49.75"
+                        }
+                    ]
+                }
+            ],
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_TRF1",
+                    "position" : "1",
+                    "tagID" : "OIL_TEMP",
+                    "desc" : "OIL TEMPERATURE OF TRANSFORMER MEASURED BY TEMPERATURE SCANNER",
+                    "tagValue" : "0"
+                }, 
+                {
+                    "topic" : "202212001_COP_TRF1",
+                    "position" : "2",
+                    "tagID" : "WINDING_TEMP",
+                    "desc" : "WINDING TEMPERATURE OF TRANSFORMER MEASURED BY TEMPERATURE SCANNER",
+                    "tagValue" : "0"
+                }
+            ]
+        }
+    ],
+    "msc" : [ 
+        {
+            "mscID" : "1"
+        }, 
+        {
+            "mscID" : "2",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "1",
+                    "tagID" : "DC_TODAY_KWH",
+                    "desc" : "DC ENERGY TODAY GENERATION",
+                    "tagValue" : "7.174648137343063e-42"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "3",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "2",
+                    "tagID" : "IN_TODAY_KWH",
+                    "desc" : "INVERTER AC ENERGY TODAY GENERATION",
+                    "tagValue" : "112975.6875"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "4",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "3",
+                    "tagID" : "VCB_TODAY_KWH",
+                    "desc" : "VCB ENERGY TODAY GENERATION",
+                    "tagValue" : "11072"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "5",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "4",
+                    "tagID" : "IR_TODAY",
+                    "desc" : "IRRADIANCE TODAY",
+                    "tagValue" : "5.90058757357894e-41"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "6",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "5",
+                    "tagID" : "PR_TODAY",
+                    "desc" : "PERFORMANCE RATIO TODAY",
+                    "tagValue" : "95"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "7",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "6",
+                    "tagID" : "PLANT_AVL_TODAY",
+                    "desc" : "PLANT AVAILABLITY TODAY",
+                    "tagValue" : "100.0159912109375"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "8",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "7",
+                    "tagID" : "GRID_AVL_TODAY",
+                    "desc" : "GRID AVAILABLITY TODAY",
+                    "tagValue" : "91.5"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "9",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "8",
+                    "tagID" : "DC_CUMM_KWH",
+                    "desc" : "DC ENERGY CUMM GENERATION",
+                    "tagValue" : "7.62054130869122e-41"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "10",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "9",
+                    "tagID" : "IN_CUMM_KWH",
+                    "desc" : "INVERTER AC ENERGY CUMM GENERATION",
+                    "tagValue" : "31628.287109375"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "11",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "10",
+                    "tagID" : "VCB_CUMM_KWH",
+                    "desc" : "VCB ENERGY CUMM GENERATION",
+                    "tagValue" : "5728"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "12",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "11",
+                    "tagID" : "IR_CUMM",
+                    "desc" : "IRRADIANCE CUMM",
+                    "tagValue" : "0"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "13",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "12",
+                    "tagID" : "PR_CUMM",
+                    "desc" : "PERFORMANCE RATIO CUMM",
+                    "tagValue" : "0"
+                }
+            ]
+        }, 
+        {
+            "mscID" : "14",
+            "tags" : [ 
+                {
+                    "topic" : "202212001_COP_MISC1",
+                    "position" : "13",
+                    "tagID" : "PLANT_AVL_CUMM",
+                    "desc" : "PLANT AVAILABLITY CUMM",
+                    "tagValue" : "0"
+                }
+            ]
+        }
+    ],
+    "isActive" : true,
+    "createdOn" : "2022-12-14 18:41:39"
+}

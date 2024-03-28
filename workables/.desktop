@@ -1,0 +1,6 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=Link to 
+Type=Link
+URL=vscode-remote://ssh-remote%2Btest-backend/home/ec2-user/projects/solar/API/files.zip
+Icon=text-html

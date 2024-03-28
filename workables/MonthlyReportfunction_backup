@@ -1,0 +1,184 @@
+const sendMonthlyReport = async (data) => {
+
+    console.log(new Date(data.fromDate).toLocaleString('en-us',{month:'long', year:'numeric'}))
+
+    let plantDetail = await getPlant(data)
+
+
+        if (plantDetail.length === 0) {
+            
+            return "Plant detail could not be found"
+        }
+
+        if (!data.email) {
+            return "Email not found"
+        }
+
+        let mqttData = await mqttService.mqttRecordWithRange({plantID: plantDetail[0].plantID, topic: plantDetail[0].topic, fromDate: data.fromDate, toDate: data.toDate, range: data.range});
+
+        if (mqttData.length === 0) {
+            
+            // var message = `
+            // <h1>Report for ${new Date(data.fromDate).toLocaleString('en-us',{month:'long', year:'numeric'})}</h1>
+            // <p>Report for ${new Date(data.fromDate).toLocaleString('en-us',{month:'long', year:'numeric'})} could not be generated as the data for the given month could not be found</p>
+            // `
+
+            // sendMail({
+            //     // to: data.email,
+            //     to: "jshyamprakash@gmail.com",
+            //     subject:`Monthly Report of ${plantDetail[0].plantName} for ${new Date(data.fromDate).toLocaleString('en-us',{month:'long', year:'numeric'})}`,
+            //     text:message,
+            //   })
+
+            // return "Data not found for the given plant ID and given date range."
+
+            return
+            
+        }
+
+        var sendResponse = [];
+        var objectToPush = {}
+
+        let getMonth = new Date(data.fromDate).toLocaleString('en-us',{month:'long'})
+
+        let sumVCTKWH = 0
+        let sumPRTOD = 0
+        let sumPAVLTOD = 0
+        let sumGRDAVLT = 0
+        let sumIRCUM = 0
+        let sumVCBTODAYIMPKWH = 0
+
+        mqttData.forEach((data)=>{
+            const { Data } = data
+
+            let plantOutput = plantDetail.map(plant=>{
+                return {
+                    
+                    msc: plant.msc ? plant.msc.map(ms=>{
+                        return {
+                            ...ms,
+                            tags: ms.tags ? ms.tags.filter((tag)=>{
+                                let filterArray = ["VC_TKWH", "PR_TOD", "PAVL_TOD", "GRD_AVLT", "IR_CUM", "VCB_TODAY_IMP_KWH"]
+                                return filterArray.includes(tag.tagID)
+                            }).map(tag=>{
+                                if (tag.unit === undefined) {
+                                    tag.unit = ""
+                                }
+                                
+                                let {topic, position, unit, desc, ...rest } = tag
+                                return {
+                                    ...rest,
+                                    tagValue: Data[0][tag.topic] && Data[0][tag.topic][parseInt(tag.position)-1] ? `${Data[0][tag.topic][parseInt(tag.position)-1]}` : 0
+                                }
+                            })
+                            :
+                            null
+                        }
+                    }).filter(item=>item.tags.length !== 0).reduce((a, b) => a.concat(b.tags[0].tagValue), []).map(Number)
+                    : null,
+
+                }
+            })
+
+            // sumVCTKWH += plantOutput[0].msc[0]
+            // sumPRTOD += plantOutput[0].msc[1]
+            // sumPAVLTOD += plantOutput[0].msc[2]
+            // sumGRDAVLT += plantOutput[0].msc[3]
+            // sumIRCUM += plantOutput[0].msc[4]
+            // sumVCBTODAYIMPKWH += plantOutput[0].msc[5]
+
+            sendResponse.push(plantOutput[0].msc)
+        })
+
+        // let avgPRTOD = sumPRTOD/sendResponse.length
+        // let avgPAVLTOD = sumPAVLTOD/sendResponse.length
+        // let avgGRDAVLT = sumGRDAVLT/sendResponse.length
+
+
+    //     const htmlData = 
+    //     `<html>
+    //         <head>
+    //         <meta charset="UTF-8">
+    //         <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    //         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    //         <title>Document</title>
+    //         </head>
+    //         <body>
+    //         <h3 style="text-align: center;">Monthly report for month of ${new Date(data.fromDate).toLocaleString('en-us',{month:'long', year:'numeric'})}</h3>
+    //         <p align="left" style="font-weight: bold; margin: 0;">SDO: Aadhav Green Power*</p>
+    //         <p align="left" style="font-weight: bold; margin: 0;">Client: ${plantDetail[0].plantName} </p>
+    //         <div style="display: flex;">
+    //         <table border='2' style="align-items: center; color:rgb(60, 57, 218); margin-left: 15%; margin-top: 10%; "cellspacing="0.5px" cellpadding="5px">
+    //           <tr align="left">
+    //             <th>Month</th>
+    //             <td>${new Date(data.fromDate).toLocaleString('en-us',{month:'long'})}</td>
+    //         </tr>
+    //         <tr align="left">
+    //             <th>VCB Total Energy</th>
+    //             <td>${parseFloat(sumVCTKWH).toFixed(2)} kWh</td>
+    //         </tr>
+    //         <tr align="left">
+    //             <th>Avg PR Ratio</th>
+    //             <td>${parseFloat(avgPRTOD).toFixed(2)}%</td>
+    //         </tr>
+    //         <tr align="left">
+    //             <th>Avg Plant Availability</th>
+    //             <td>${parseFloat(avgPAVLTOD).toFixed(2)}%</td>
+    //         </tr>
+    //         <tr align="left">
+    //             <th>Avg Grid Availability</th>
+    //             <td>${parseFloat(avgGRDAVLT).toFixed(2)}%</td>
+    //         </tr>
+    //         <tr align="left">
+    //             <th>Total IR</th>
+    //             <td>${parseFloat(sumIRCUM).toFixed(2)} kWh/m2</td>
+    //         </tr>
+    //         <tr align="left">
+    //             <th>Total VCB Import</th>
+    //             <td>${parseFloat(sumVCBTODAYIMPKWH).toFixed(2)} kWh</td>
+    //         </tr>
+    //         </table>
+    //         </div>
+    //         </body>
+    //     </html>`;
+
+    
+
+    //     message= `
+    //   <h1>Report for month of ${new Date(data.fromDate).toLocaleString('en-us',{month:'long', year:'numeric'})}</h1>
+    //   <p>Please find attached copy of report generated for ${new Date(data.fromDate).toLocaleString('en-us',{month:'long', year:'numeric'})}</p>
+    //   `
+
+      
+        // pdf.create(htmlData).toFile(`./${plantDetail[0].plantID}_${new Date(data.fromDate).toLocaleString('en-us',{month:'short', year:'numeric'}).replace(" ", "_")}.pdf`, (err, res)=>{
+        //     if (err) console.log(err);
+        // })
+
+        // pdf.create(htmlData).toBuffer((err, buffer) => {
+        //     if (err) {
+        //         console.log(err)
+        //     }
+
+        //     sendMail({
+        //         to: data.email,
+        //         // to: "jshyamprakash@gmail.com",
+        //         subject:`Monthly Report of ${plantDetail[0].plantName} for ${new Date(data.fromDate).toLocaleString('en-us',{month:'short', year:'numeric'})}`,
+        //         text:message,
+        //         attachments: {
+        //             filename: `report_${plantDetail[0].plantID}_${new Date(data.fromDate).toLocaleString('en-us',{month:'short', year:'numeric'}).replace(" ", "_")}.pdf`,
+        //             content: buffer
+        //         }
+        //       })            
+
+        // })
+
+        objectToPush[getMonth] = sendResponse
+
+        objectToPush.March.map((mar)=>{
+            console.log(mar)
+        })
+
+
+            return objectToPush
+
+}
