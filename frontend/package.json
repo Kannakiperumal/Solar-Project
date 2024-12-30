@@ -13,6 +13,7 @@
     "chart.js": "^4.2.1",
     "chartjs-plugin-zoom": "^2.0.1",
     "date-fns": "^2.29.3",
+    "exceljs": "^4.4.0",
     "final-form": "^4.20.7",
     "jwt-decode": "^3.1.2",
     "moment": "^2.29.4",
@@ -34,7 +35,8 @@
     "semantic-ui-css": "^2.5.0",
     "semantic-ui-react": "^2.1.4",
     "slick-carousel": "^1.8.1",
-    "web-vitals": "^2.1.4"
+    "web-vitals": "^2.1.4",
+    "xlsx": "^0.18.5"
   },
   "scripts": {
     "start": "react-scripts start --host 0.0.0.0",

@@ -96,6 +96,10 @@ const getPlantMqttIntermediate = async (plantID) => {
     return await backendApi.post("/getIconPath", plantID, {headers: authHeader()})
   }
 
+  const getDataForOneDay = async(info) => {
+    return await backendApi.post("/getdataforoneday", info)
+  }
+
   
 
   export default {
@@ -112,5 +116,6 @@ const getPlantMqttIntermediate = async (plantID) => {
     getMonthlyReport,
     uploadIcon,
     getAlarmsInRange,
-    getIconPath
+    getIconPath,
+    getDataForOneDay
   }

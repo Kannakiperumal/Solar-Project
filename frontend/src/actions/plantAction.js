@@ -1,4 +1,4 @@
-import { ACDB_TABLE_IS_SHOWN, ALARMS_IN_RANGE, GET_ALL_ACTIVE_ALARMS, GET_ALL_PLANTS, GET_ICON_PATH, GET_PLANT_ID, GET_PLANT_MQTT_INTERMEDIATE, GET_REPORT, PLANT_MQTT_WITH_RANGE, RESET_ICON_PATH, RESET_MQTT_WITH_RANGE, SET_MESSAGE } from "./types";
+import { ACDB_TABLE_IS_SHOWN, ALARMS_IN_RANGE, GET_ALL_ACTIVE_ALARMS, GET_ALL_PLANTS, GET_ICON_PATH, GET_PLANT_ID, GET_PLANT_MQTT_INTERMEDIATE, GET_REPORT, PLANT_MQTT_WITH_RANGE, RESET_ICON_PATH, RESET_MQTT_WITH_RANGE, SET_MESSAGE, GET_DATA_FOR_ONE_DAY, RESET_DATA_FOR_ONE_DAY } from "./types";
 
 import { toast } from 'react-hot-toast';
 import format from 'date-fns/format'
@@ -553,3 +553,51 @@ export const getImagePath = (plantID) => {
     })
   }
 }
+
+export const getDataForOneDay = (info) => {
+  return (dispatch) => {
+    return DataService.getDataForOneDay(info)
+      .then((response) => {
+        console.log('Full API Response:', response);  // Log the full API response to see the structure
+
+        if (response.data.code !== 200) {
+          dispatch({
+            type: SET_MESSAGE,
+            payload: response.data.message,
+          });
+          toast.error(response.data.message);  // Show error message
+          return Promise.reject(response.data.message);
+        }
+
+        // Check if the response data array is valid
+        if (response.data.data && Array.isArray(response.data.data) && response.data.data.length > 0) {
+          console.log('Dispatching data to Redux:', response.data.data);  // Log the data before dispatching
+          
+          dispatch({
+            type: GET_DATA_FOR_ONE_DAY,
+            payload: response.data.data,  // Dispatch the data to Redux
+          });
+
+          toast.success('File Downloaded Successfully');
+          return Promise.resolve(response.data.data);  // Resolve the promise with the data
+        } else {
+          console.error('No valid data returned from the API');
+          return Promise.reject('No valid data');
+        }
+      })
+      .catch((error) => {
+        const message = 
+          (error.response && error.response.data && error.response.data.message) ||
+          error.message ||
+          error.toString();
+
+        dispatch({
+          type: SET_MESSAGE,
+          payload: message,
+        });
+
+        toast.error(message);  // Show error notification
+        return Promise.reject(message);
+      });
+  };
+};
