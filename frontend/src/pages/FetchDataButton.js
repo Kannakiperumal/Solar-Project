@@ -34,14 +34,14 @@ const FetchDataButton = ({ plantID, getDataForOneDay, dataForOneDay }) => {
   const generateExcel = async (data) => {
     const workbook = new ExcelJS.Workbook();
     const worksheet = workbook.addWorksheet('in');
-  
+
     // Add Plant Name Heading
     const plantName = data.length > 0 ? data[0].plantName : 'Unknown Plant';
     const plantNameRow = worksheet.addRow([plantName]);
     plantNameRow.font = { size: 16, bold: true };
     worksheet.mergeCells('A1:L1');
     plantNameRow.alignment = { horizontal: 'center', vertical: 'middle' };
-  
+
     // Add Headers
     const headers = [
       'DateTime',
@@ -60,7 +60,7 @@ const FetchDataButton = ({ plantID, getDataForOneDay, dataForOneDay }) => {
     const headerRow = worksheet.addRow(headers);
     headerRow.font = { size: 12, bold: true };
     headerRow.alignment = { horizontal: 'center', vertical: 'middle' };
-  
+
     // Process data and add rows
     data.forEach((item) => {
       const transformer = item.transformer?.[0];
@@ -68,11 +68,11 @@ const FetchDataButton = ({ plantID, getDataForOneDay, dataForOneDay }) => {
       const inverter = acdb?.inverter || transformer?.inverter;
       const vcb = item.vcb?.[0];
       const wms = item.wms || [];
-  
+
       const getTagValue = (tags, tagID) => {
         return tags?.find((tag) => tag.tagID === tagID)?.tagValue ?? '';
       };
-  
+
       const findWmsTagByID = (wmsArray, tagID) => {
         for (let wmsItem of wmsArray) {
           const tagValue = wmsItem.tags?.find(tag => tag.tagID === tagID)?.tagValue;
@@ -80,25 +80,25 @@ const FetchDataButton = ({ plantID, getDataForOneDay, dataForOneDay }) => {
         }
         return ''; // Return empty string if not found
       };
-  
+
       const rowData = [
-        moment(item.mqttTime).format('DD-MM-YYYY HH:mm'), 
-        parseFloat(getTagValue(inverter?.[0]?.tags, 'ACT_PWR')) || 0, 
-        parseFloat(getTagValue(inverter?.[1]?.tags, 'ACT_PWR')) || 0, 
+        moment(item.mqttTime).format('DD-MM-YYYY HH:mm'),
+        parseFloat(getTagValue(inverter?.[0]?.tags, 'ACT_PWR')) || 0,
+        parseFloat(getTagValue(inverter?.[1]?.tags, 'ACT_PWR')) || 0,
         parseFloat(getTagValue(inverter?.[2]?.tags, 'ACT_PWR')) || 0,
-        parseFloat(getTagValue(inverter?.[3]?.tags, 'ACT_PWR')) || 0, 
-        parseFloat(vcb?.tags?.find((tag) => tag.tagID === 'TTL_ACT_PWR')?.tagValue) || 0, 
-        parseFloat(findWmsTagByID(wms, 'IRRADIANCE')) || 0,             
-        parseFloat(findWmsTagByID(wms, 'AMB_TEMP')) || 0,               
-        parseFloat(findWmsTagByID(wms, 'WIND_SPEED')) || 0,             
-        0,                                                            
-        0,                                                             
-        0,                                                             
+        parseFloat(getTagValue(inverter?.[3]?.tags, 'ACT_PWR')) || 0,
+        parseFloat(vcb?.tags?.find((tag) => tag.tagID === 'TTL_ACT_PWR')?.tagValue) || 0,
+        parseFloat(findWmsTagByID(wms, 'IRRADIANCE')) || 0,
+        parseFloat(findWmsTagByID(wms, 'AMB_TEMP')) || 0,
+        parseFloat(findWmsTagByID(wms, 'WIND_SPEED')) || 0,
+        0,
+        0,
+        0,
       ];
-  
+
       const dataRow = worksheet.addRow(rowData);
       dataRow.font = { size: 10 };
-  
+
       dataRow.eachCell((cell) => {
         cell.alignment = { horizontal: 'center', vertical: 'middle' };
       });
@@ -106,34 +106,34 @@ const FetchDataButton = ({ plantID, getDataForOneDay, dataForOneDay }) => {
       worksheet.addRow([]);
 
     });
-  
+
     // Auto-width for columns
     worksheet.columns = headers.map((header) => ({ width: header.length + 5 }));
-  
+
     // Save the Excel file
     try {
       const buffer = await workbook.xlsx.writeBuffer();
       const blob = new Blob([buffer], {
         type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
       });
-  
+
       const link = document.createElement('a');
       link.href = URL.createObjectURL(blob);
       const today = new Date();
       const formattedDate = today.toISOString().slice(0, 10).replace(/-/g, '_');
       const filename = `TodayReport_${plantName}_${formattedDate}.xlsx`;
       link.download = filename;
-  
+
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
-  
+
       console.log(`Excel file "${filename}" created and downloaded successfully!`);
     } catch (error) {
       console.error('Error writing Excel file:', error);
     }
   };
-  
+
   return (
     <Button color="blue" onClick={handleFetchData}>
       Download Today Report
